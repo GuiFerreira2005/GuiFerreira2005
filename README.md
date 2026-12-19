@@ -28,6 +28,9 @@ Pipeline completo de ingestão e visualização de microclima, estruturado da co
 * **Armazenamento e Qualidade:** Persistência em `SQLite` com rotina de validação e filtragem de outliers na ingestão.
 * **Visualização:** Disponibilização dos dados via API e painel interativo construído com `Chart.js`.
 
+#### 🤖 [NLW Agents — Assistente de Meta com Gemini](https://github.com/GuiFerreira2005/nlw-agents-assistente-meta)
+Assistente de meta para jogos com a API do Gemini, em HTML, CSS e JavaScript puro — projeto da imersão NLW Agents (Rocketseat), com [demo online](https://guiferreira2005.github.io/nlw-agents-assistente-meta/).
+
 ---
 
 ### Formação Complementar
