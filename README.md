@@ -22,7 +22,7 @@ técnicos de ingestão, tratamento, análise e visualização de dados.
 ### Projetos em Destaque
 
 #### 🌦️ [Estação Meteorológica IoT — Pipeline End-to-End](https://github.com/GuiFerreira2005/estacao_meteorologica)
-Pipeline completo de ingestão e visualização de microclima, estruturado da coleta física à exibição em interface web:
+Pipeline completo de ingestão e visualização de microclima, estruturado da coleta física à exibição em interface web, com [demo online](https://estacao-meteorologica-kjfw.onrender.com/) (últimos dados coletados):
 * **Coleta:** Leitura de sensores ambientais (`DHT22`, `BMP280`, `LDR` e `MQ`) via ESP32 com MicroPython.
 * **Mensageria e Ingestão:** Transmissão de telemetria via protocolo MQTT para backend em Python (`Flask`).
 * **Armazenamento e Qualidade:** Persistência em `SQLite` com rotina de validação e filtragem de outliers na ingestão.
