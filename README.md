@@ -29,7 +29,11 @@ Pipeline completo de ingestão e visualização de microclima, estruturado da co
 * **Visualização:** Disponibilização dos dados via API e painel interativo construído com `Chart.js`.
 
 #### 🤖 [NLW Agents — Assistente de Meta com Gemini](https://github.com/GuiFerreira2005/nlw-agents-assistente-meta)
-Assistente de meta para jogos com a API do Gemini, em HTML, CSS e JavaScript puro — projeto da imersão NLW Agents (Rocketseat), com [demo online](https://guiferreira2005.github.io/nlw-agents-assistente-meta/).
+Assistente de meta para jogos desenvolvido na imersão NLW Agents (Rocketseat), estruturado da engenharia de prompt à exibição em interface web, com [demo online](https://guiferreira2005.github.io/nlw-agents-assistente-meta/):
+- **Engenharia de Prompt:** Montagem dinâmica de contexto com restrição de escopo, foco no patch atual e formato de saída controlado.
+- **Integração com LLM:** Consumo direto da API do Gemini (`gemini-2.0-flash`) via `fetch` com grounding ativado (`google_search`) para dados atualizados.
+- **Interface e Lógica:** Construído em HTML, CSS e JavaScript puro, gerenciando validação de entrada, estados de carregamento e tratamento de erros.
+- **Renderização:** Conversão das respostas em Markdown para HTML formatado em tempo real via Showdown.
 
 ---
 
