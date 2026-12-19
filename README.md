@@ -1,25 +1,44 @@
 # Guilherme Brandão de Freitas Ferreira
 
-Estagiário de suporte em TI (N1/N2) e administrador Microsoft 365 —
-licenças, Exchange Online, SharePoint/OneDrive, Intune, AD + Entra ID,
-onboarding/offboarding e gestão de ativos. Cursando Ciência da Computação
-na Universidade Paulista (UNIP), campus Marquês (noturno), com o objetivo
-de atuar na área de dados.
+📍 São Paulo, SP  
+🎓 Ciência da Computação — Universidade Paulista (UNIP), campus Marquês (noturno)  
+💼 Estagiário de Suporte de TI | Foco em Engenharia e Ciência de Dados
 
-## Stack
+Atuo com suporte técnico (N1/N2, field service/service desk), administração
+de ambientes Microsoft 365 e automação de rotinas operacionais, com projetos
+técnicos de ingestão, tratamento, análise e visualização de dados.
 
-- **Dados:** Python (pandas), SQL, Power BI, Excel avançado
-- **Automação:** PowerShell, Power Automate, Microsoft Graph
-- **Backend/IoT:** Flask, SQLite, ESP32/MicroPython, MQTT
-- **Infra:** Windows 10/11, Microsoft 365, Entra ID, Intune
+---
 
-## Projeto em destaque
+### Stack e Ferramentas
 
-- **[Estação meteorológica](https://github.com/GuiFerreira2005/estacao_meteorologica)**
-  — coleta de microclima com ESP32 e sensores (DHT22, BMP280, LDR, MQ),
-  envio via MQTT, backend Flask + SQLite com validação de outliers,
-  API e dashboard Chart.js. Pipeline de ingestão completo, do sensor ao gráfico.
+* **Dados e Análise:** Python (`pandas`), SQL, Power BI, Excel Avançado
+* **Automação e IA:** PowerShell, Power Automate, Microsoft Graph, n8n, Engenharia de Prompt, Agentes de IA
+* **Backend e IoT:** Flask, SQLite, ESP32 / MicroPython, MQTT
+* **Infraestrutura e Identidade:** Windows 10/11, Microsoft 365 (Exchange Online, SharePoint, OneDrive, Intune), Active Directory + Entra ID (IAM)
 
-## Contato
+---
 
-- LinkedIn: https://www.linkedin.com/in/guilherme-brand%C3%A3o-875550249/
+### Projetos em Destaque
+
+#### 🌦️ [Estação Meteorológica IoT — Pipeline End-to-End](https://github.com/GuiFerreira2005/estacao_meteorologica)
+Pipeline completo de ingestão e visualização de microclima, estruturado da coleta física à exibição em interface web:
+* **Coleta:** Leitura de sensores ambientais (`DHT22`, `BMP280`, `LDR` e `MQ`) via ESP32 com MicroPython.
+* **Mensageria e Ingestão:** Transmissão de telemetria via protocolo MQTT para backend em Python (`Flask`).
+* **Armazenamento e Qualidade:** Persistência em `SQLite` com rotina de validação e filtragem de outliers na ingestão.
+* **Visualização:** Disponibilização dos dados via API e painel interativo construído com `Chart.js`.
+
+---
+
+### Formação Complementar
+
+* **Xperiun** — Profissional do Futuro *(Power BI, Python, Agentes de IA)*
+* **Alura** — Imersão Dados com Python
+* **Rocketseat** — NLW Agents
+* **Hashtag Treinamentos** — Jornada Inteligência Artificial
+
+---
+
+### Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-brand%C3%A3o-875550249/)
